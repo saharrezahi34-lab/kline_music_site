@@ -19,12 +19,15 @@ html {
     scroll-behavior: smooth
 }
 
-body {
-    margin: 0;
-    background: var(--ivory);
-    color: var(--ink);
-    font: 16px/1.65 var(--sans);
-    -webkit-font-smoothing: antialiased
+/* Home Hero - Gold Decorative Background Shape */
+body[data-page="index"] .hero-visual {
+    position: relative;
+    isolation: isolate;
+}
+
+
+body[data-page="index"] .hero-visual .floating-note {
+    z-index: 2;
 }
 
 a {
