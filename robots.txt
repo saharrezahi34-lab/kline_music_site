@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://saharrezahi34-lab.github.io/kline-music/sitemap.xml
+Sitemap: https://saharrezahi34-lab.github.io/kline_music_site/sitemap.xml

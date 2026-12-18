@@ -2,12 +2,12 @@
 
 A responsive, multi-page front-end redesign concept for Kline Music, a family-owned music store located at 2200 Sutterville Road, Sacramento, California.
 
-This is an independent website redesign concept and is not the official Kline Music website.
+This is an independent website redesign concept. It is not the official Kline Music website and is not affiliated with the business.
 
 ## 1. Live Project
 
-- **Live Website:** https://saharrezahi34-lab.github.io/kline-music/
-- **GitHub Repository:** https://github.com/saharrezahi34-lab/kline-music
+- **Live Website:** https://saharrezahi34-lab.github.io/kline_music_site/
+- **GitHub Repository:** https://github.com/saharrezahi34-lab/kline_music_site
 - **Primary Branch:** `main`
 
 ## 2. Website Pages
@@ -30,10 +30,11 @@ This is an independent website redesign concept and is not the official Kline Mu
 - CSS3
 - Vanilla JavaScript (ES6+)
 - JSON
-- Git and GitHub Pages
+- Git and GitHub
+- GitHub Pages
 - Google Fonts
 - Google Maps Embed
-- Lighthouse
+- Google Lighthouse
 - W3C Nu HTML Checker
 - W3C CSS Validator
 
@@ -43,18 +44,18 @@ The project is a static front-end website. It does not require a JavaScript fram
 
 The project separates structured content from presentation and interaction logic.
 
-The following data files are included:
+The data files are:
 
-- `data/hours.json` — Weekly store hours and information used by the hours display.
+- `data/hours.json` — Weekly store hours and related information.
 - `data/lessons.json` — Lesson categories and instrument information.
 - `data/faq.json` — Frequently asked questions and answers.
 - `data/rentals.json` — Instrument rental rates used by the rental table, search and calculator.
 
-JavaScript uses these data files to display the relevant information. Fallback behavior should be verified if a data request fails.
+JavaScript uses these JSON files to display the relevant information. The website should be tested to confirm that the data files load correctly and that appropriate fallback behavior is available when a request fails.
 
 ## 5. Website Features
 
-The redesign is intended to provide the following features:
+The redesign includes the following intended functionality:
 
 - Responsive desktop, tablet and mobile layouts.
 - Responsive navigation with keyboard support.
@@ -62,7 +63,7 @@ The redesign is intended to provide the following features:
 - Instrument and accessory categories.
 - Lesson category filtering.
 - Instrument suggestion helper.
-- Lesson request form with a multi-step flow and review screen.
+- Multi-step lesson request form with a review screen.
 - Instrument rental rate table.
 - Rental search and calculator.
 - Repair request form with file validation and image previews.
@@ -72,66 +73,54 @@ The redesign is intended to provide the following features:
 - Search-engine metadata and structured business information.
 - Local image assets and descriptive alternative text.
 
-Feature descriptions are subject to final browser testing.
+Actual functionality should be confirmed through browser testing of the published website.
 
 ## 6. Instructor Review — Nine Reported Correction Categories
 
-The following items correspond to the nine categories in the instructor's written review.
+The following categories summarize the nine correction areas identified in the instructor's review.
 
-They are documented here as project requirements and correction targets. Their final completion status must be confirmed through source-code inspection and live testing.
+1. **README and Project Evidence:** Maintain complete project documentation, remove unfinished notes and provide an accurate evidence index.
+2. **Sitemap and robots.txt:** Use the correct GitHub Pages domain and repository path in sitemap and robots files.
+3. **Photography:** Use optimized local photographs, including images for Shop in Store cards, with appropriate credits and alternative text.
+4. **Lesson Request Flow:** Provide three navigable steps and a separate summary screen before confirmation.
+5. **Instrument Suggestion Helper:** Provide working rental-price links for flute, clarinet and trumpet.
+6. **Home Page:** Use one primary H1 heading, include the required review section, and provide the correct favicon and social-sharing metadata.
+7. **SEO:** Provide page descriptions of at least 140 characters, canonical URLs, absolute HTTPS social-sharing image URLs and complete structured business information, including geographic coordinates.
+8. **Data Organization:** Keep business hours, lessons, FAQs and rental information in separate JSON files.
+9. **After Screenshots:** Include six final screenshots covering the Home, Shop and Rentals pages.
 
-1. **README and project evidence:** Complete project documentation, remove unfinished notes and provide an accurate evidence index.
-2. **Sitemap and robots.txt:** Replace placeholder URLs with the actual GitHub Pages domain and repository path.
-3. **Photography:** Use optimized local stock photographs, including photographs for the Shop in Store cards, with appropriate image credits and alternative text.
-4. **Lesson request flow:** Provide three navigable steps and a separate summary screen before confirmation.
-5. **Instrument suggestion helper:** Include working rental-price links for flute, clarinet and trumpet.
-6. **Home page:** Use one primary H1 heading, include the required review section and provide the correct favicon and social-sharing metadata.
-7. **SEO:** Provide page descriptions of at least 140 characters, canonical URLs, an absolute HTTPS social-sharing image URL and complete structured business data with geographic coordinates.
-8. **Data organization:** Store business hours, lessons, FAQs and rental information in separate JSON files.
-9. **After screenshots:** Include four current screenshots showing Home and Rentals on desktop and mobile.
+These categories describe the instructor's requested corrections. Their completion should be confirmed against the final source code and live website rather than assumed from this documentation alone.
 
-The original fifteen-item project brief must also be checked separately before claiming that all fifteen requirements have been completed.
+The original fifteen-item project brief must also be checked separately before claiming that every original requirement has been satisfied.
 
 ## 7. Performance and Validation Evidence
 
-### Lighthouse Report
+### Lighthouse
 
-The supplied Lighthouse report was captured on December 16, 2026.
-
-| Category / Metric | Mobile | Desktop |
-|---|---:|---:|
-| Performance | 100 | 100 |
-| Accessibility | 95 | 95 |
-| Best Practices | 100 | 100 |
-| SEO | 100 | 100 |
-| First Contentful Paint | 1.5 s | 0.4 s |
-| Largest Contentful Paint | 1.5 s | 0.4 s |
-| Total Blocking Time | 0 ms | 0 ms |
-| Cumulative Layout Shift | 0 | 0.001 |
-| Speed Index | 1.5 s | 0.5 s |
-
-Original Lighthouse screenshots:
+Lighthouse reports are stored in:
 
 - `Screenshot/Lighthouse/Mobile.jpeg`
 - `Screenshot/Lighthouse/Desktop.jpeg`
 
-These are historical results from the stated capture date. They do not guarantee the same scores for later versions of the website.
+The reports should be interpreted according to their actual capture dates and test conditions. Lighthouse scores can vary between runs and should not be treated as guaranteed results.
+
+The latest submitted screenshots should be used as the evidence for the final version of the website.
 
 ### W3C HTML Validation
 
-The supplied Nu HTML Checker screenshot is:
+The HTML validation evidence is stored in:
 
 - `Screenshot/W3C/1.jpeg`
 
-The recorded result for the live Home page on December 16, 2026 reported no errors or warnings.
+The recorded Home page validation result from December 16, 2026 reported no errors or warnings.
 
-A current validation should be performed after the final code changes.
+A fresh validation should be performed after any subsequent HTML changes.
 
 ### W3C CSS Validation
 
-The CSS validation result must be added after validating the published stylesheet with the W3C CSS Validator.
+The published stylesheet should be checked with the W3C CSS Validator. The result should be documented using the actual validation output.
 
-No unverified CSS validation result is claimed in this document.
+No unverified CSS validation result is claimed here.
 
 ## 8. Screenshots and Recording
 
@@ -140,29 +129,33 @@ Project evidence is organized in the `Screenshot/` directory.
 | Folder | Contents |
 |---|---|
 | `Screenshot/Befor/` | Before redesign screenshots |
-| `Screenshot/After/` | After redesign screenshots |
-| `Screenshot/Lighthouse/` | Mobile and desktop Lighthouse reports |
-| `Screenshot/W3C/` | HTML and CSS validation evidence |
+| `Screenshot/After/` | Six final After screenshots |
+| `Screenshot/Lighthouse/` | Desktop and mobile Lighthouse reports |
+| `Screenshot/W3C/` | W3C HTML validation evidence |
 | `Screenshot/Recording/` | Website demonstration recording |
 
-The available archive previously contained four Before screenshots, one After screenshot and one demonstration recording.
-
-The required four final After screenshots should include:
+The six After screenshots cover:
 
 1. Home — Desktop
 2. Home — Mobile
-3. Rentals — Desktop
-4. Rentals — Mobile
+3. Shop — Desktop
+4. Shop — Mobile
+5. Rentals — Desktop
+6. Rentals — Mobile
 
-Only screenshots actually included in the final project archive should be listed as completed evidence.
+The Before folder contains four screenshots.
+
+The Recording folder contains the website demonstration recording.
+
+Only evidence files actually included in the repository should be considered submitted.
 
 ## 9. Photography and Credits
 
-Website photographs should be stored locally in:
+Website photographs are stored locally in:
 
 `assets/images/`
 
-Optimized WebP images are preferred to reduce image file sizes and improve loading performance.
+Optimized WebP images are used where appropriate to reduce image file sizes and improve loading performance.
 
 Photo sources, photographer names and applicable license information should be documented in:
 
@@ -201,10 +194,12 @@ The concept does not provide online checkout, payment processing, customer accou
 
 ## 12. Credits and Quality Assurance
 
+The project includes the following supporting documentation:
+
 - `CREDITS.md` — Photograph sources, photographer attribution and licensing information.
 - `QA_REPORT.md` — Project testing results, identified issues and verification notes.
 
-The final QA report should distinguish between:
+The QA report should distinguish between:
 
 - Issues fixed and verified.
 - Changes implemented but not fully tested.
@@ -215,21 +210,23 @@ The final QA report should distinguish between:
 
 Before final submission, verify the following:
 
-- [ ] All nine instructor correction categories are implemented and tested.
-- [ ] All fifteen original brief requirements are checked against the original brief.
+- [ ] All nine instructor correction categories have been checked against the final implementation.
+- [ ] All fifteen original brief requirements have been checked against the original brief.
 - [ ] No placeholder URLs remain.
 - [ ] All required photographs load correctly.
-- [ ] All image credits are documented.
+- [ ] Image credits and licensing information are documented.
 - [ ] The lesson request flow works through all three steps and its summary screen.
 - [ ] Instrument helper rental links work correctly.
 - [ ] All four JSON data files load successfully.
 - [ ] SEO metadata and structured data are valid.
-- [ ] All four final After screenshots are included.
+- [ ] All six final After screenshots are included.
+- [ ] Before screenshots are included.
 - [ ] Lighthouse reports are captured from the final published version.
 - [ ] W3C HTML validation is completed.
 - [ ] W3C CSS validation is completed.
 - [ ] Desktop and mobile layouts are checked.
 - [ ] No JavaScript console errors or broken internal links remain.
+- [ ] The final README, CREDITS and QA report match the actual project files.
 
 ---
 

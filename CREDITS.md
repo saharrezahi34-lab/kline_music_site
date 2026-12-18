@@ -1,11 +1,12 @@
-
 # CREDITS — Kline Music Website Redesign
 
-## Photography
+## 1. Photography
 
 This independent website redesign concept uses stock photography from Pexels for illustrative and editorial purposes.
 
 The photographs are not intended to represent the actual Kline Music store, its employees, customers, or premises.
+
+### Photo Sources
 
 | Photographer | Subject | Pexels Source |
 |---|---|---|
@@ -22,11 +23,11 @@ The photographs are not intended to represent the actual Kline Music store, its 
 | Bulat Latypov | Microphone and headphones | https://www.pexels.com/photo/a-microphone-and-a-headphone-on-a-mic-stand-6185147/ |
 | Walls.io | Music-related desk accessories | https://www.pexels.com/photo/computer-accessories-on-desk-15569281/ |
 
-**Pexels license:** https://www.pexels.com/license/
+**Pexels License:** https://www.pexels.com/license/
 
-## Local Image Assets
+## 2. Local Image Assets
 
-The following optimized WebP image files are currently present in the project:
+The project includes the following WebP image assets:
 
 - `assets/images/brass-instruments.webp`
 - `assets/images/guitar.webp`
@@ -37,17 +38,33 @@ The following optimized WebP image files are currently present in the project:
 - `assets/images/piano.webp`
 - `assets/images/violin.webp`
 
-All website image references should use local project assets. Direct Pexels image-hosting URLs should not be used in the website.
+Website image references should use local project assets rather than direct Pexels image-hosting URLs.
 
-## Other Assets and Services
+The local image files should be checked against the photo sources above to confirm that the correct photographer attribution is associated with each image.
+
+## 3. Fonts and External Services
 
 - **Google Fonts:** DM Serif Display and Inter.
-- **Google Maps:** Embedded map on the Visit & Contact page.
+- **Google Maps:** Embedded map used on the Visit & Contact page.
 
-## Project Notice
+These third-party services are subject to their respective terms and policies.
+
+## 4. Image Accessibility and Optimization
+
+- Use descriptive alternative text for meaningful images.
+- Use empty alternative text for purely decorative images.
+- Prefer optimized WebP images for suitable photographic assets.
+- Verify that all local image paths resolve correctly.
+- Avoid unnecessary large image downloads.
+
+## 5. Project Notice
 
 This project is an independent website redesign concept created for educational and portfolio purposes.
 
 It is not the official Kline Music website and is not affiliated with, endorsed by, or operated by Kline Music.
 
 All third-party photographs, fonts, and services remain the property of their respective owners and are subject to their applicable licenses and terms.
+
+---
+
+**Concept design prepared by Pooya Ai. Not the official Kline Music website.**
