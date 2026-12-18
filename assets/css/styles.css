@@ -15,19 +15,27 @@
     box-sizing: border-box
 }
 
-html {
-    scroll-behavior: smooth
+/* Remove unwanted outer spacing */
+html,
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100%;
+    min-height: 100%;
 }
 
-/* Home Hero - Gold Decorative Background Shape */
+/* Home Hero decorative layers */
 body[data-page="index"] .hero-visual {
     position: relative;
     isolation: isolate;
 }
 
-
 body[data-page="index"] .hero-visual .floating-note {
     z-index: 2;
+}
+
+body[data-page="index"] {
+    overflow-x: hidden;
 }
 
 a {
@@ -2865,4 +2873,3 @@ th {
     white-space: nowrap !important;
     border: 0 !important;
 }
-
