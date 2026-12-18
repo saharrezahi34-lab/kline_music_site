@@ -1,0 +1,51 @@
+﻿KLINE MUSIC - FINAL PROJECT REPORT
+Date: 12/18/2026 17:15:22
+----------------------------------
+
+PROJECT FILES:
+404.html
+about.html
+CREDITS.md
+faq.html
+index.html
+lessons.html
+QA_REPORT.md
+README.md
+rentals.html
+repairs.html
+robots.txt
+shop.html
+sitemap.xml
+visit.html
+
+IMAGE CHECK:
+Total images: 14
+Images over 200KB: 1
+
+REQUIRED FILES:
+index.html : True
+shop.html : True
+rentals.html : True
+lessons.html : True
+repairs.html : True
+about.html : True
+visit.html : True
+faq.html : True
+404.html : True
+robots.txt : True
+sitemap.xml : True
+README.md : True
+
+GIT STATUS:
+ M README.md
+ D Screenshot/After/README.md
+ M assets/js/app.js
+?? assets/images/-aWK43E2s2vy34XBVcCvf5QQI1wgbDRWIq9n4aentBvkYAmlCJIGJPqqBPfdXizsLK35HAopt3epvqNBq55wGUcy3IaHLsOyrT1ruqu461xZ7rD9KauyMDbts1gYSeHZnAnXcSupqi8GViwfU3xQ9jJliSPScyZNGnU7Ps3CEdnQnldRV47x5K8A-hio7IBf.webp
+?? assets/images/0BMd0ppsvBlQ_pOyqjA_7oXIA67FDZPz0p2-nsqtAb0Zt6HgVf_9AAT1L2YzPKWPkaTjUvTA4sDQPuUcIdnjXM-8LNcuf2ucnLi5h03eH39CYlSqRGgslNKwdQfgjygaz37cQFd15M9ejXPBrCHTpdQ1MQ375ZLKWne5XbB8zw3M7sLoW5RwMSA-mCtSuLXe.webp
+?? assets/images/5G7MvS16DMuTRZcEiq0kRC3eRL2-HcAnTKud2tfdnjJJUbyBRnbug_qWkkm4V-yJCrgNmpFQuhCc1e_EIYIOy5ZB5Po3lGcCAfI_zMjRb6kpcJSc8wbvWO3N1Oku6dvOvmp8F7VhlnRcwV9GvLOk_oC0JoO5KsDe2k2QBR4sStPDycAhJarxXvkcOJafsAat.webp
+?? assets/images/XhFudMX5HezDOYYQyHH1Fse5sivicNVVqQdXInrXqH8ssO16D5x77JT2UZebAjPyQrkc1Y65OFoBQL26nrLjZrJQSMlH_iXj18KmB3D5r3sdRwVXs-pVU-2bTL-jdQDfCFmDA54j7x_YgwHi2BLmaLeT0lEcxuNupD7PcIMZW4TgPQ06sQOkWDJCWCB1hrKF.webp
+?? assets/images/ZbIB-Hy-VHYybSJulrukqh8DUHrIVuOQp89cx8MjriGWxdCdv2VmzHz-QocVRTB0lVgMHeajc5wtbyq8W5BsbBTNC3_1YJ0I-T6jKVjdZebblFYpKR71-Z4-StedycMEkcgpcpwGXPnQKrKwswGtGSGT7yU4OFGCHQEyC30Et14.webp
+?? assets/images/h1VPrzGYeNc_jodK0uMr5lOlG_3Yzv7adxd9oEg5bNVSin85qNWIustVBjsVsTNmkvP130_HY1-c3RQ_O016O8UZk-_WvWhyJhNQIQT6YcnpBmV6w5zh-orRbSJRWTC9_Yc1QL9mbxqTOjOeuGltEEHgXSqF322H881-mlUcOsLxNE1bvyr0hgHdTJhZb4Cs.webp
+
+HTML FILE COUNT:
+9
